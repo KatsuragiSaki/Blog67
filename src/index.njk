@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ site.title }}</title>
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="alternate" type="application/atom+xml" title="{{ site.title }}" href="/feed.xml">
+  <link rel="stylesheet" href="/css/landing.css">
+</head>
+<body>
+  <main class="gate">
+	  <img class="tachie tachie-1" src="/images/tachie1.png" alt="tachie1">
+	  <img class="tachie tachie-2" src="/images/tachie2.png" alt="tachie2">
+	  <img class="tachie tachie-3" src="/images/tachie3.png" alt="tachie3">
+    <!-- Top retro window bar -->
+    <div class="gate-bar">
+      <span>INDEX // GATE</span>
+      <span>[ _ ] [ □ ] [ × ]</span>
+    </div>
+
+    <!-- Main visual + intro -->
+    <div class="gate-body">
+      <!-- Replace with your own anime / collage image in assets/images/ -->
+      <div class="cover-art">
+	      <img src="/images/cover.webp" alt="cover">
+      </div>
+
+      <h1 class="site-title">{{ site.title }}</h1>
+      <p class="motto">mi na djica lo nu lo drata cu jinga mi.</p>
+
+      <a class="enter-btn" href="/home/">[ ENTER ]</a>
+
+      <nav class="quick-links">
+        <a href="/archive/">Archive</a> ·
+        <a href="/info/">Information</a>
+      </nav>
+    </div>
+
+    <!-- Optional 88x31 badges / stickers area -->
+    <footer class="gate-footer">
+      <a href="/feed.xml"><img class="badge-img" src="/images/badges/rss.png" alt="RSS / Atom Feed"></a>
+      <img class="badge-img" src="/images/badges/w3m.png" alt="w3m ready">
+      <img class="badge-img" src="/images/badges/no-js.png" alt="Zero JS, Pure HTML">
+      <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener"><img class="badge-img" src="/images/badges/cc-by-sa.png" alt="CC BY-SA 4.0"></a>
+    </footer>
+  </main>
+</body>
+</html>

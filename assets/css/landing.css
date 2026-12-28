@@ -1,0 +1,174 @@
+/* 1. Palette: adjust freely to match your artwork */
+:root {
+  --bg: #ece7dc;
+  --grid: rgba(44, 38, 32, 0.08);
+  --card: #f9f6ee;
+  --ink: #23201c;
+  --accent: #7a2e2e;
+  --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --serif: Georgia, "Noto Serif CJK SC", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+/* 2. Full-screen centered layout + CSS graph-paper background */
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+  color: var(--ink);
+  font-family: var(--mono);
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(var(--grid) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* 3. Retro window card with hard offset shadow */
+.gate {
+  width: 100%;
+  max-width: 480px;
+  background: var(--card);
+  border: 2px solid var(--ink);
+  box-shadow: 6px 6px 0 var(--ink);
+  position: relative;
+}
+
+.gate-bar {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.75rem;
+  background: var(--ink);
+  color: var(--card);
+  letter-spacing: 0.05em;
+}
+
+.gate-body {
+  padding: 1.75rem 1.5rem;
+  text-align: center;
+}
+
+/* 4. Artwork / collage frame */
+.cover-art {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 1px dashed var(--ink);
+  margin-bottom: 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  overflow: hidden;
+  background: #e3dccb;
+}
+
+.cover-art img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.site-title {
+  font-family: var(--serif);
+  font-size: 1.8rem;
+  margin: 0 0 0.4rem 0;
+}
+
+.motto {
+  font-size: 0.85rem;
+  margin: 0 0 1.5rem 0;
+  opacity: 0.75;
+}
+
+/* 5. Classic [ ENTER ] button with press effect */
+.enter-btn {
+  display: inline-block;
+  padding: 0.55rem 1.6rem;
+  border: 2px solid var(--ink);
+  background: var(--accent);
+  color: var(--card);
+  text-decoration: none;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  box-shadow: 3px 3px 0 var(--ink);
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.enter-btn:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 1px 1px 0 var(--ink);
+}
+
+.quick-links {
+  margin-top: 1.25rem;
+  font-size: 0.8rem;
+}
+
+.quick-links a {
+  color: var(--ink);
+}
+
+/* 6. Bottom badges bar */
+.gate-footer {
+  border-top: 1px solid var(--ink);
+  padding: 0.6rem 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.badge {
+  font-size: 0.7rem;
+  padding: 0.15rem 0.45rem;
+  border: 1px solid var(--ink);
+  background: var(--bg);
+}
+
+.badge-img {
+	height: 31px;
+	width: auto;
+	display: block;
+	image-rendering: pixelated;
+}
+
+.tachie {
+	position: absolute;
+	pointer-events: none;
+	filter: drop-shadow(4px 4px 0 var(--ink));
+}
+
+.tachie-1 {
+	width: 260px;
+	left: -180px;
+	bottom: 0px;
+	z-index: 10;
+}
+
+.tachie-2 {
+	width: 280px;
+	right: -50px;
+	top: -160px;
+	z-index: -1;
+	transform: rotate(20deg);
+}
+
+.tachie-3 {
+	width: 300px;
+	right: -150px;
+	bottom: -20px;
+	z-index: 10;
+}
+@media (max-width: 960px) {
+  .tachie {
+    display: none;
+  }
+}
