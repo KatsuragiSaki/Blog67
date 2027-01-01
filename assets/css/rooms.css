@@ -1,0 +1,184 @@
+:root{
+    --serif: Georgia, "Noto Serif CJK SC", "Songti SC", serif;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+}
+
+@view-transition {
+    navigation: auto;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--serif);
+    --bg: #efece4;
+    --ink: #1a1917;
+    --muted: #6c685f;
+    --line: rgba(26, 25, 23, 0.22);
+    background: var(--bg);
+    color: var(--ink);
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    padding: 0.85rem 1.75rem;
+    border-bottom: 1px solid var(--line);
+    font-family: var(--mono);
+    font-size: 0.82rem;
+}
+
+.site-brand {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: bold;
+    text-decoration: none;
+    color: inherit;
+    letter-spacing: 0.02em;
+}
+
+.nav {
+    display: flex;
+    gap: 1.1rem;
+}
+
+.nav a {
+    text-decoration: none;
+    color: inherit;
+    opacity: 0.68;
+}
+
+/*directory.njk settings*/
+.exhibition {
+      display: grid;
+      grid-template-columns: 330px 1fr;
+      align-items: start;
+    }
+
+.sidebar {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    border-right: 1px solid var(--line);
+    padding: 2.5rem 1.75rem 1.75rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background: var(--bg);
+}
+
+.sidebar h1 {
+    font-size: 3.1rem;
+    line-height: 0.96;
+    font-weight: normal;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.25rem 0;
+}
+
+.shift {
+    display: block;
+    padding-left: 1.1em;
+    font-style: italic;
+}
+
+.sidebar p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+    color: var(--muted);
+    max-width: 24ch;
+    margin: 0;
+}
+
+.vertical-stamp {
+    position: absolute;
+    top: 2.5rem;
+    right: 1.1rem;
+    writing-mode: vertical-rl;
+    font-family: var(--serif);
+    font-size: 0.78rem;
+    letter-spacing: 0.28em;
+    color: var(--muted);
+}
+
+.slogan {
+    font-family: var(--mono);
+    font-size: 0.74rem;
+    letter-spacing: 0.14em;
+    color: var(--muted);
+    margin-bottom: 1rem;
+}
+
+.sidebar-foot {
+    font-family: var(--mono);
+    font-size: 0.73rem;
+    color: var(--muted);
+    border-top: 1px solid var(--line);
+    padding-top: 1rem;
+    line-height: 1.85;
+}
+
+/* doors */
+.catalog{
+    display: flex;
+    flex-direction: column;
+}
+
+.door {
+    min-height: 185px;
+    display: grid;
+    grid-template-columns: 86px 1fr auto;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 2.1rem 2.5rem;
+    border-bottom: 1px solid var(--line);
+    color: var(--ink);
+    text-decoration: none;
+    transition: background 0.24s ease, color 0.24s ease, padding-left 0.24s ease;
+}
+
+.door:last-child {
+    border-bottom: none;
+}
+.door-index {
+    font-family: var(--mono);
+    font-size: 2.2rem;
+    font-weight: 300;
+    opacity: 0.45;
+    line-height: 1;
+}
+
+.door-title {
+    font-size: 2.1rem;
+    font-weight: normal;
+    margin: 0 0 0.25rem 0;
+    letter-spacing: -0.02em;
+}
+
+.door-sub {
+    font-family: var(--mono);
+    font-size: 0.78rem;
+    opacity: 0.7;
+    margin: 0;
+}
+
+.door-arrow {
+    font-family: var(--mono);
+    font-size: 1.35rem;
+    transition: transform 0.2s ease;
+}
+
+.door:hover {
+    background: var(--hover-bg, var(--ink));
+    color: var(--hover-ink, var(--bg));
+    padding-left: 3.2rem;
+}
+
+.door:hover .door-arrow {
+    transform: translateX(6px);
+}

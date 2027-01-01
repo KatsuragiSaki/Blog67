@@ -1,0 +1,30 @@
+---
+layout: rooms.njk
+title: Directory
+---
+
+    <section class="exhibition">
+        <aside class="sidebar">
+            <span class="vertical-stamp">館内案内・目録</span>
+            <div>
+                <div class="slogan">LOBBY // DIRECTORY</div>
+                <h1>New<span class="shift">Era.</span></h1>
+                <p>I have always imagined that Paradise will be a kind of library.</p>
+            </div>
+            <div class="sidebar-foot">
+                &copy; 2022–2026 {{ site.author }}
+            </div>
+        </aside>
+        <main class="catalog">
+            {% for room in rooms %}
+                <a class="door" href="{{ room.url }}" style="--hover-bg: {{ room.hoverBg }}; --hover-ink: {{ room.hoverInk }};">
+                    <span class="door-index">{{ "0" if loop.index < 10 }}{{ loop.index }}</span>
+                    <div>
+                        <h2 class="door-title">{{ room.title }}</h2>
+                        <p class="door-sub">{{ room.sub }}</p>
+                    </div>
+                    <span class="door-arrow">→</span>
+                </a>
+            {% endfor %}
+        </main>
+    </section>

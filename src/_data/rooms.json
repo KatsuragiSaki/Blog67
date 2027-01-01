@@ -1,0 +1,37 @@
+[
+  {
+    "id": "books",
+    "title": "Bookshelf",
+    "sub": "STANDING SPINES · EX-LIBRIS DESK",
+    "url": "/books/",
+    "hoverBg": "#4e2323",
+    "hoverInk": "#f4ecd8"
+  },
+  
+  {
+    "id": "films",
+    "title": "Theatre / 35mm",
+    "sub": "SPROCKET RAIL · WIDESCREEN FRAMES",
+    "url": "/films/",
+    "hoverBg": "#0d0c0b",
+    "hoverInk": "#f0e6d2"
+  },
+  
+  {
+    "id": "music",
+    "title": "Record Room",
+    "sub": "ALBUM · KEY",
+    "url": "/music/",
+    "hoverBg": "#1539cf",
+    "hoverInk": "#f4f5f0"
+  },
+
+  {
+    "id": "gallery",
+    "title": "Art Museum",
+    "sub": "ILLUSTRATIONS · SKETCHES · DESIGN",
+    "url": "/gallery/",
+    "hoverBg": "#492d22",
+    "hoverInk": "#e6c786"
+  }
+]

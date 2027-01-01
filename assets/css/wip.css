@@ -1,0 +1,314 @@
+:root {
+    --serif: Georgia, "Noto Serif CJK SC", "Songti SC", serif;
+    --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
+    --bg: #805d44;
+    --bg-deep: #241a13;
+    --character: #e6c786;
+    --line: rgba(230, 199, 134, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-deep);
+    color: var(--character);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+}
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0.85rem 1.75rem;
+    border-bottom: 1px solid var(--line);
+}
+
+.site-brand {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: bold;
+    color: inherit;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: 1.1rem;
+    flex-wrap: wrap;
+}
+
+.nav a{
+    color: inherit;
+    text-decoration: none;
+}
+
+.gallery-stage {
+    flex: 1;
+    display: grid;
+    place-items: center;
+    padding: clamp(0.75rem, 2.2vw, 2rem);
+}
+
+.poster {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    width: min(100%, 1440px, calc((100vh - 120px) * 16 / 9));
+    container-type: inline-size;
+    background-color: var(--bg);
+    overflow: hidden;
+    
+}
+
+.museum {
+    position: absolute;
+    overflow: hidden;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 51.4%;
+}
+
+.museum img{
+    width: 100%;
+    height: 100%;
+    display: block;
+    opacity: 0.38;
+    filter: blur(0.4cqw);
+    object-fit: cover;
+    mix-blend-mode: overlay;
+    transform: scale(1.03);
+}
+
+.poster-title,
+.pattern {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  pointer-events: none;
+}
+
+.muse {
+  position: absolute;
+  left: 39.35%;
+  top: 60.41%;
+  width: 11.40%;
+  height: 27.72%;
+  display: block;
+  transform: translate(-50%, -50%) rotate(24.55deg);
+  filter: drop-shadow(0.42cqw 0.11cqw 0.16cqw rgb(43, 26, 16));
+}
+
+.eye {
+  position: absolute;
+  left: 74.44%;
+  top: 21.30%;
+  width: 4.81%;
+  height: 24.27%;
+  display: block;
+}
+
+.w, .i, .p {
+  position: absolute;
+  display: block;
+  transition: transform 0.3s ease;
+}
+
+.w { left: 50.83%; top: 13.59%; width: 11.71%; height: 18.94%; }
+.i { left: 61.81%; top: 55.12%; width: 4.78%;  height: 14.81%; }
+.p { left: 84.45%; top: 49.45%; width: 6.81%;  height: 16.44%; }
+
+.w:hover, .i:hover, .p:hover {
+  transform: translateY(-0.5cqw) rotate(-2deg);
+}
+
+.rectangle-g,
+.rectangle-r {
+  position: absolute;
+}
+
+.rectangle-g {
+  background-color: rgba(63, 107, 100, 0.88);
+  left: 68.49%;
+  top: 29.01%;
+  width: 4.58%;
+  height: 25.32%;
+}
+
+.rectangle-r {
+  background-color: #66252c;
+  left: 80.98%;
+  top: 31.46%;
+  width: 5.50%;
+  height: 22.87%;
+}
+
+.hazard {
+  position: absolute;
+  left: 8.35%;
+  top: 63.61%;
+  width: 26.80%;
+  height: 4.26%;
+  background: repeating-linear-gradient(
+    90deg,
+    #ffdd55 0% 3.35%,
+    transparent 3.35% 5.32%,
+    #28220b 5.32% 8.67%,
+    transparent 8.67% 10.64%
+    );
+  transform: skewX(-22.4deg);
+}
+
+/* curl-page */
+.lobby-under {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background-color: #efece4;
+  background-image:
+    linear-gradient(to right, rgba(28, 27, 24, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(28, 27, 24, 0.045) 1px, transparent 1px);
+  background-size: 3.2cqw 3.2cqw;
+  pointer-events: none;
+}
+
+.peel-hint-arrow {
+  position: absolute;
+  right: 1.05cqw;
+  bottom: 0.75cqw;
+  font-family: var(--mono);
+  font-size: 1.35cqw;
+  color: #1c1b18;
+  opacity: 0.55;
+  transition: opacity 0.25s ease, transform 0.35s ease;
+}
+
+.lobby-cta {
+  position: absolute;
+  right: 2.3cqw;
+  bottom: 2.6cqw;
+  text-align: right;
+  color: #1c1b18;
+  opacity: 0;
+  transform: translate(0.9cqw, 0.9cqw);
+  transition:
+  opacity 0.32s ease 0.08s,
+  transform 0.48s cubic-bezier(0.22, 1, 0.36, 1) 0.04s;
+}
+
+.lobby-cta-kicker {
+  display: block;
+  font-family: var(--mono);
+  font-size: 0.82cqw;
+  letter-spacing: 0.18em;
+  color: #787368;
+  margin-bottom: 0.45cqw;
+}
+
+.lobby-cta-main {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55cqw;
+  font-family: var(--serif);
+  font-size: 1.35cqw;
+  letter-spacing: 0.12em;
+  padding-bottom: 0.28cqw;
+  border-bottom: 1.5px solid #6e472a;
+}
+
+.lobby-cta-arrow {
+  font-family: var(--mono);
+  transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.poster-sheet {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  background-color: var(--bg);
+  clip-path: polygon(0% 0%, 100% 0%, 100% 90.4%, 94.6% 100%, 0% 100%);
+  transition: clip-path 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.curl-shadow-host {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 5.4%;
+  height: 9.6%;
+  z-index: 10;
+  pointer-events: none;
+  filter: drop-shadow(-0.45cqw -0.35cqw 0.75cqw rgba(18, 10, 5, 0.52));
+  transition:
+    width 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    height 0.52s cubic-bezier(0.22, 1, 0.36, 1),
+    filter 0.52s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.curl-flap {
+  position: absolute;
+  inset: 0;
+  clip-path: polygon(0% 0%, 100% 0%, 0% 100%);
+  border-top-left-radius: 0.45cqw;
+  background: linear-gradient(
+    135deg,
+    #c2b198 0%,
+    #ddd0ba 26%,
+    #f2e9da 42%,
+    #cfc0a8 47.5%,
+    #8a745b 50%,
+    #5e4b38 51.5%
+  );
+}
+
+.peel-hit {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  width: 7.5%;
+  height: 12.8%;
+  z-index: 20;
+  cursor: pointer;
+}
+
+.peel-hit:hover,
+.peel-hit:focus-visible {
+  width: 27%;
+  height: 48%;
+}
+
+.peel-hit:hover ~ .poster-sheet,
+.peel-hit:focus-visible ~ .poster-sheet {
+  clip-path: polygon(0% 0%, 100% 0%, 100% 54.67%, 74.5% 100%, 0% 100%);
+}
+
+.peel-hit:hover ~ .curl-shadow-host,
+.peel-hit:focus-visible ~ .curl-shadow-host {
+  width: 25.5%;
+  height: 45.33%;
+  filter: drop-shadow(-1.1cqw -0.85cqw 1.65cqw rgba(18, 10, 5, 0.56));
+}
+
+.peel-hit:hover ~ .lobby-under .peel-hint-arrow,
+.peel-hit:focus-visible ~ .lobby-under .peel-hint-arrow {
+  opacity: 0;
+}
+
+.peel-hit:hover ~ .lobby-under .lobby-cta,
+.peel-hit:focus-visible ~ .lobby-under .lobby-cta {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+.peel-hit:hover ~ .lobby-under .lobby-cta-arrow {
+  transform: translateX(0.35cqw);
+}

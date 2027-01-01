@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>{% if title %}{{ title }} | {% endif %}{{ site.title }}</title>
+        <link rel="stylesheet" href="/css/wip.css">
+    </head>
+    <body>
+        <header class="topbar">
+        <div class="logo">
+            <a class="site-brand" href="/">{{ site.title }}</a>
+        </div>
+            <nav class="nav">
+                <a href="/directory/" class="dir">Directory</a>
+                <a href="/home/" class="home">Home</a>
+                <a href="/archive/" class="arc">Archive</a>
+                <a href="/moments/" class="memo">Moments</a>
+            </nav>
+        </header>
+        
+        <main class="gallery-stage">
+            <div class="poster">
+                <a class="peel-hit" href="/directory/" aria-label="Return to Lobby"></a>
+                <div class="lobby-under" aria-hidden="true">
+                    <span class="peel-hint-arrow">→</span>
+                    <div class="lobby-cta">
+                        <span class="lobby-cta-main"> RETURN TO LOBBY
+                            <span class="lobby-cta-arrow">→</span>
+                        </span>
+                    </div>
+                </div>
+                <div class="poster-sheet">
+                    <div class="museum">
+                        <img src="/wip/backdrop.webp" />
+                    </div>
+                    <img class="poster-title" src="/wip/poster-back.svg" />
+                    <div class="hazard"></div>
+                    <div class="rectangle-g"></div>
+                    <div class="rectangle-r"></div>
+                    <img class="muse" src="/wip/muse-sticker.webp" />
+                    <img class="eye" src="/wip/eye-slice.webp" />
+                    <img class="pattern" src="/wip/poster-front.svg" />
+                    <img class="w" src="/wip/wip-w.svg" />
+                    <img class="i" src="/wip/wip-i.svg" />
+                    <img class="p" src="/wip/wip-p.svg" />
+                </div>
+                <div class="curl-shadow-host" aria-hidden="true">
+                    <div class="curl-flap"></div>
+                </div>
+            </div>
+        </main>
+    </body>
+</html>
