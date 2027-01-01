@@ -6,7 +6,7 @@
 @view-transition {navigation: auto;}
 
 html {
-  scrollbar-gutter: stable;
+  scrollbar-gutter: stable both-edges;
   background-color: var(--bg-deep); /* wip.css 用 --bg-deep；rooms.css 用 #efece4 */
 }
 
