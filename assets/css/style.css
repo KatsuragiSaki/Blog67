@@ -10,6 +10,11 @@
   --mono: ui-monospace, "Cascadia Mono", Consolas, monospace;
 }
 
+html {
+  scrollbar-gutter: stable;
+  background-color: var(--bg-deep); /* wip.css 用 --bg-deep；rooms.css 用 #efece4 */
+}
+
 /* Use Japanese Mincho for Japanese pages (keeps --mono intact) and inline lang="ja" elements */
 html:lang(ja) {
   --serif: var(--serif-ja);
